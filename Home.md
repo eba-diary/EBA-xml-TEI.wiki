@@ -93,7 +93,13 @@ example:
 
 `<name type=“book” ref="#distinctid">name of book</name>`
 
+* Botany (Flora)       
+Here's how to code the named plant and document them for the site index
+example:
+`<rs type="plant" ref=“#daisy>daisy</rs>`
+
 * Addresses (for letters)
+example
 `<p><address rend="embossed">                     `
 `<addrLine>Telephone 4949 Mayfair</addrLine>                 `
 `</address></p>             `
@@ -106,7 +112,10 @@ example:
 `<unclear>Theodore</unclear> `
 
 example:
-`<sic>2. October</sic>` (when date is obviously wrong)
+`<sic>2. October</sic>` (when date is obviously wrong, but not sure what it should be)
+
+example:
+`<persName ref="#Beato_Antonio"><choice><sic>Beats</sic><corr>Beato</corr></choice></persName>`
 
 * Measurements 
 For anything presented in measurements and quantities eg money. This takes several attributes, but in most cases what we really need is the @type attribute.
@@ -116,15 +125,7 @@ example
 
 `<measure type=“distance”>15 miles</measure>`
 
-* Botany (Flora)       
-Here's how to code the named plants important in EBA's worlds, and document them for the site index
+* Textual features
 example:
-`<rs type="plant" ref=“#daisy>daisy</rs>`
-`textual features`
- `<hi rend="underline">coli cystitis</hi>`
+`<hi rend="underline">coli cystitis</hi>`
 `<hi rend="superscript">st</hi>`
-
-
-
-
- 
