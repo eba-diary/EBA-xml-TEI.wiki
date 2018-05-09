@@ -46,7 +46,7 @@ example:
 `<placeName ref="Nile_River">Nile</placeName>`
 
 
-* persName 
+* [persName](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-persName.html) 
 For people. We tease out the distinction between real and fictional in our prosopography lists and entries for the Site Index. (see below). 
 Note for @ref: include “” and #. 
 The XML:ID is “#Lastname_Firstname” or “#Lastname_Firstname_Title” or “#Lastname_Title” 
@@ -58,12 +58,15 @@ example:
 `<persName ref="#Doge_F">Doge Foscari</persName> `
 `His <persName ref="#Sawtell_Mrs">wife </persName>`
 
-* orgName
-Family names, Companies, organizations
+* [orgName](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDORG)
+Use the term ‘organization’ for any named collection of people regarded as a single unit. Typical examples include institutions such as ‘Harvard College’ or ‘the BBC’ and businesses such as ‘Apple’ or ‘Google’ but also racial or ethnic groupings or political factions where these are regarded as forming a single agency such as ‘the Scythians’ or ‘the Militant Tendency’. We include family names/groups in this designation.
 example:
-`<orgName xml:id="Drovers">the Drovers</orgName>`
+`the <orgName ref="Drovers">Drovers</orgName>` (note that 'the' is outside the tags)
 
-`<orgName xml:id="Valpys">the Valpys</orgName>`
+`the <orgName ref="Valpys">Valpys</orgName>`
+
+`<orgName ref="British_Museum">British Museum</orgName>`
+
 
 * Dates       
 Used in titles, dates within text, and within letters.
@@ -77,6 +80,8 @@ example:
 `<date when="1902-12-14">Third Sunday in Advent. Dec. 14.</date> `
 
 `<date when="-0100">100 BC</date> `
+
+`<date from="1301" to="1400">fourteenth century</date>`
 
 * Name       
 Details the name of a vessel, ship, man-made building (eg hotel), monument, animal, event
